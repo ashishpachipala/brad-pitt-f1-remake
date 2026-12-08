@@ -27,4 +27,3 @@ The project is an independent fan-made study and is not affiliated with or endor
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). Please submit changes with clear sources and preserve the distinction between observed facts, creative intentions, and unverified assumptions.
-

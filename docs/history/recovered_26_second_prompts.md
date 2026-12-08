@@ -1,0 +1,20 @@
+# Recovered 26-second generation prompts
+
+These are verbatim prompts extracted from original Codex history, saved as Markdown now; they were recorded as tool arguments, not recovered original .md files. Two nearby attempts are included because the local video has not been independently matched to a specific job.
+
+## Attempt 2026-11-28T20:29:49.422Z
+
+Model: seedance_2_5; duration: 26 seconds.
+
+Reference IDs, in submitted order: 6ae9e323-eddf-4169-8d78-fe72eca8b2b2, 4318b63f-c885-4957-9d54-3b4568f8c792, 7ba9ac7a-48de-4d00-9d3a-e4064ba6333e, d2df60dd-6cf8-4a78-809d-be9872964ee1, 05a54407-d4e1-453b-aa47-74fffca062dd
+
+APEX — From Last to First. Original photorealistic motorsport film, PART 1 of 2, 0–26 seconds. Maintain reference hero black and gold number 7 APEX race car, reference white-and-black racing suit and same adult driver; the race is already underway, dry night, realistic stadium floodlights, same circuit and continuous geography. 0–8 seconds: sustained moving overhead drone, establish a 15-car field, hero toward back, cars racing forward with convincing spacing, wheel contact and aerodynamic stability. 8–14: APEX fights cleanly through traffic including silver Audi and orange McLaren; briefly cut to the calm helmeted driver. 14–20: show red Ferrari ahead and APEX closing. 20–26: a coherent side-by-side Ferrari battle, APEX overtakes and accelerates forward; Mercedes and dark blue Red Bull remain ahead at the end. Preserve car colors and numbers; a single trajectory and consistent screen direction, no collisions, no wet road. Camera: grounded overhead and low tracking cameras with natural parallax, moderate 180-degree shutter motion blur, subtle sensor grain, highlights from fixed track lights, restrained color, no artificial sharpening. Realistic inertia, tires roll at road speed, brake and acceleration physics, wheel-to-asphalt contact. One continuous male race commentator only, no dialogue from driver, with natural race engine and crowd sound beneath. Say: 'Look at this comeback! APEX was buried in the field earlier, and now they are charging back into this race! One after another, he keeps finding a way through! This is turning into something special! He's still not done! Ferrari is next, and APEX is absolutely flying! He gets the Ferrari! This is unbelievable pace from APEX!' No subtitles, no invented text.
+
+## Attempt 2026-11-28T20:46:29.369Z
+
+Model: seedance_2_5; duration: 26 seconds.
+
+Reference IDs, in submitted order: 6ae9e323-eddf-4169-8d78-fe72eca8b2b2, 4318b63f-c885-4957-9d54-3b4568f8c792, 7ba9ac7a-48de-4d00-9d3a-e4064ba6333e, d2df60dd-6cf8-4a78-809d-be9872964ee1, 05a54407-d4e1-453b-aa47-74fffca062dd
+
+Original motorsport commercial, 26 seconds, race underway at dry floodlit night circuit. Every vehicle on the track is a single-seater open-wheel Formula race car: exposed wheels, low nose, front and rear wings. No road cars, sedans, safety cars, SUVs or trucks on track. Preserve the reference black and gold number 7 APEX car and reference driver racing suit. Film a clear race story: opening sustained aerial, fifteen distinct open-wheel race cars tightly spaced; APEX begins at rear. Then APEX passes silver and orange open-wheel rivals. Show a brief helmeted driver close-up. Then a red open-wheel race car is ahead, APEX closes, runs side-by-side, and APEX pulls fully ahead of it. Last shot: APEX chasing two open-wheel leaders, black turquoise Mercedes and dark blue Red Bull; the red car is behind APEX. One circuit, dry surface, consistent black night and fixed floodlights; no unnecessary changes of livery, track or lighting. Natural tires contacting tarmac, believable vehicle speed and scale, coherent screen direction, subtle motion blur and camera vibration, not synthetic smear. One male commentator, no driver dialogue, race engines and crowd under voice: 'Look at this comeback! APEX was buried in the field earlier, and now they are charging back into this race! One after another, he keeps finding a way through! This is turning into something special! Ferrari is next, and APEX is absolutely flying! He gets the Ferrari! This is unbelievable pace from APEX!' No subtitles.
+
